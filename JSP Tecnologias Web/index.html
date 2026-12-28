@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JSP - Servicios tecnológicos para empresas e industrias. Sistemas a medida, automatización, plataformas web y soluciones digitales que impulsan la operación." />
+  <meta name="theme-color" content="#2b4dff" />
+  <title>JSP - Servicios Tecnológicos</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b4dff'/%3E%3Ctext x='31' y='45' font-family='Arial Black,Arial' font-size='36' font-weight='900' fill='%23f3efe7' text-anchor='middle'%3EJ%3C/text%3E%3Ccircle cx='48' cy='15' r='7' fill='%23f3efe7'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="bg-layer" aria-hidden="true"></div>
+
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="header" id="header">
+    <a class="header__logo" href="#hero" aria-label="JSP inicio">
+      JSP<span class="header__dot">.</span>
+    </a>
+    <nav class="header__nav" aria-label="Principal">
+      <a href="#hero">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Trabajos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="header__cta" href="#contacto" data-magnetic>
+      <span>Hablemos</span>
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <button class="header__burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__nav" aria-label="Menú móvil">
+      <a href="#hero"><span>Inicio</span></a>
+      <a href="#servicios"><span>Servicios</span></a>
+      <a href="#proyectos"><span>Trabajos</span></a>
+      <a href="#contacto"><span>Contacto</span></a>
+    </nav>
+    <div class="menu__foot">
+      <span>hola@jsp.studio</span>
+      <span>+34 600 000 000</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="hero" id="hero">
+      <div class="hero__top">
+        <p class="eyebrow" data-hero-fade>Servicios tecnológicos <span class="dot"></span> Empresas <span class="dot"></span> Soluciones</p>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="line" data-hero-line>JSP</span>
+        <span class="line" data-hero-line>Tecnología</span>
+        <span class="line line--accent" data-hero-line>Cambios que impulsan empresas</span>
+      </h1>
+
+      <div class="hero__bottom">
+        <div class="hero__badge" data-hero-fade>
+          <span class="hero__badgeNum">+15</span>
+          <span class="hero__badgeTxt">años creando<br />soluciones tecnológicas</span>
+        </div>
+        <p class="hero__lede" data-hero-fade>
+          <em>JSP Tecnología</em> brinda soluciones integrales de infraestructura, ciberseguridad,
+          respaldo energético, software y capacitación técnica, orientadas a garantizar la continuidad
+          operativa de empresas e industrias.
+        </p>
+        <a class="hero__scroll" href="#clientes" data-magnetic>
+          <span class="hero__scrollLabel">Desliza</span>
+          <span class="hero__scrollTrack"><i></i></span>
+        </a>
+      </div>
+
+      <div class="hero__media" data-parallax="0.18" data-reveal-media>
+        <div class="media media--hero">
+          <img src="https://picsum.photos/seed/JSP-hero/1400/1000" alt="" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <section class="rotate" aria-label="Qué ofrecemos">
+      <div class="rotate__viewport">
+        <div class="rotate__track" data-marquee data-speed="1.3">
+          <div class="rotate__item">
+            <span class="rotate__num">01</span>
+            <h2 class="rotate__title">Soluciones personalizadas</h2>
+            <p class="rotate__text">Proporcionamos soluciones personalizadas y diseñamos lo que es mejor para tu empresa, agregamos valor y proveemos servicios.</p>
+          </div>
+          <div class="rotate__item">
+            <span class="rotate__num">02</span>
+            <h2 class="rotate__title">Socios Tecnológicos</h2>
+            <p class="rotate__text">Convertimos en tu aliado tecnológico de confianza como ya lo hicieron otros clientes.</p>
+          </div>
+          <div class="rotate__item">
+            <span class="rotate__num">03</span>
+            <h2 class="rotate__title">Aseguramos el Éxito</h2>
+            <p class="rotate__text">Comprender la problemática y asegurar el éxito de los proyectos de los clientes son nuestros principales focos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="clients" id="clientes">
+      <div class="clients__head">
+        <h2 class="clients__title" data-title-reveal>Clientes que ya <em>confían</em> en nosotros</h2>
+      </div>
+      <div class="clients__carrousel" aria-label="Clientes">
+        <div class="clients__row">
+          <div class="clients__track" data-marquee data-speed="0.85">
+            <div class="clients__logo"><img src="Imagenes/ZARATE-MUNI.svg" alt="Municipalidad de Zárate" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/UTN.svg" alt="UTN" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/UIC.svg" alt="UIC" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/TRAFIGURA.svg" alt="Trafigura" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/TOYOTA.svg" alt="Toyota" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/TECMACO.svg" alt="Tecmaco" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/SINEA.svg" alt="Sinea" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/SIEMENS.svg" alt="Siemens" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/SEA.svg" alt="SEA" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/PETROMINING.svg" alt="Petromining" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="clients__row">
+          <div class="clients__track" data-marquee data-speed="0.9" data-direction="reverse">
+            <div class="clients__logo"><img src="Imagenes/OTI.svg" alt="OTI" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/MASTERBUS.svg" alt="Masterbus" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/HBF.svg" alt="HBF" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/FERRERO.svg" alt="Ferrero" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/EUROAMERICA.svg" alt="Euroamérica" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/ESCOBAR-MUNI.svg" alt="Municipalidad de Escobar" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/dalmine.svg" alt="Dalmine" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/CLINICADELTA.svg" alt="Clínica Delta" loading="lazy" /></div>
+            <div class="clients__logo"><img src="Imagenes/CESVI.svg" alt="CESVI" loading="lazy" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="servicios">
+      <div class="services__head">
+        <h2 class="section-title" data-title-reveal>Lo que hacemos</h2>
+      </div>
+
+      <ul class="services__list">
+        <li class="service" data-service>
+          <span class="service__num">01</span>
+          <span class="service__name">Software Factory</span>
+          <ul class="service__desc">
+            <li>Diseño de sistemas a medida</li>
+            <li>Diseño y hosting de sitios web</li>
+            <li>Aplicaciones Móviles</li>
+          </ul>
+          <span class="service__arrow">↗</span>
+          <div class="service__preview">
+            <div class="media"><img src="https://picsum.photos/seed/JSP-factory/900/700" alt="" loading="lazy" /></div>
+          </div>
+        </li>
+        <li class="service" data-service>
+          <span class="service__num">02</span>
+          <span class="service__name">Consultoría y<br />Soporte Técnico</span>
+          <ul class="service__desc">
+            <li>Outsourcing y gestión de proyectos</li>
+            <li>Soporte on site</li>
+            <li>Mantenimientos IT</li>
+            <li>Venta de Insumos</li>
+            <li>Capacitaciones</li>
+          </ul>
+          <span class="service__arrow">↗</span>
+          <div class="service__preview">
+            <div class="media"><img src="https://picsum.photos/seed/JSP-soporte/900/700" alt="" loading="lazy" /></div>
+          </div>
+        </li>
+        <li class="service" data-service>
+          <span class="service__num">03</span>
+          <span class="service__name">Servicios Industriales</span>
+          <ul class="service__desc">
+            <li>Diseño y montaje de sistemas de CCTV</li>
+            <li>Sistemas de detección y alarma de lucha contra incendios según norma NFPA</li>
+            <li>Montaje de sistemas de control de acceso</li>
+            <li>Servicios de internet</li>
+            <li>Reparaciones edilicias</li>
+          </ul>
+          <span class="service__arrow">↗</span>
+          <div class="service__preview">
+            <div class="media"><img src="https://picsum.photos/seed/JSP-industrial/900/700" alt="" loading="lazy" /></div>
+          </div>
+        </li>
+        <li class="service" data-service>
+          <span class="service__num">04</span>
+          <span class="service__name">Montajes Eléctricos</span>
+          <ul class="service__desc">
+            <li>Cableado estructurado y FO</li>
+            <li>Armado de tableros</li>
+            <li>Iluminación e instalaciones eléctricas</li>
+            <li>Montaje de alarmas para seguridad patrimonial</li>
+          </ul>
+          <span class="service__arrow">↗</span>
+          <div class="service__preview">
+            <div class="media"><img src="https://picsum.photos/seed/JSP-electrico/900/700" alt="" loading="lazy" /></div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="projects" id="proyectos">
+      <div class="projects__head">
+        <h2 class="section-title section-title--light" data-title-reveal>Descubrí<br />nuestros trabajos</h2>
+      </div>
+      <div class="projects__grid" data-projects-grid>
+        <article class="project">
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t1/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Diseño de aplicaciones móviles</h3></div>
+          <a class="project__more" href="servicio.html?s=diseno-de-aplicaciones-moviles">Ver más <span>↗</span></a>
+        </article>
+        <article class="project">
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t2/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Outsourcing en Tecnología</h3></div>
+          <a class="project__more" href="servicio.html?s=outsourcing-en-tecnologia">Ver más <span>↗</span></a>
+        </article>
+        <article class="project">
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t3/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Provisión de Insumos</h3></div>
+          <a class="project__more" href="servicio.html?s=provision-de-insumos">Ver más <span>↗</span></a>
+        </article>
+        <article class="project">
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t4/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Networking</h3></div>
+          <a class="project__more" href="servicio.html?s=networking">Ver más <span>↗</span></a>
+        </article>
+        <article class="project">
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t5/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Diseño y Hosting de Sitios Web</h3></div>
+          <a class="project__more" href="servicio.html?s=diseno-y-hosting-de-sitios-web">Ver más <span>↗</span></a>
+        </article>
+        <article class="project">
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t6/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Departamento virtual de sistemas</h3></div>
+          <a class="project__more" href="servicio.html?s=departamento-virtual-de-sistemas">Ver más <span>↗</span></a>
+        </article>
+        <article class="project is-extra" hidden>
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t7/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Desarrollo de Sistemas a medida</h3></div>
+          <a class="project__more" href="servicio.html?s=desarrollo-de-sistemas-a-medida">Ver más <span>↗</span></a>
+        </article>
+        <article class="project is-extra" hidden>
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t8/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Gestión de proyectos</h3></div>
+          <a class="project__more" href="servicio.html?s=gestion-de-proyectos">Ver más <span>↗</span></a>
+        </article>
+        <article class="project is-extra" hidden>
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t9/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Consultoría en sistemas</h3></div>
+          <a class="project__more" href="servicio.html?s=consultoria-en-sistemas">Ver más <span>↗</span></a>
+        </article>
+        <article class="project is-extra" hidden>
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t10/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Capacitaciones</h3></div>
+          <a class="project__more" href="servicio.html?s=capacitaciones">Ver más <span>↗</span></a>
+        </article>
+        <article class="project is-extra" hidden>
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t11/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Sistemas de detección y alarmas contra incendios</h3></div>
+          <a class="project__more" href="servicio.html?s=sistemas-de-deteccion-y-alarmas-contra-incendios">Ver más <span>↗</span></a>
+        </article>
+        <article class="project is-extra" hidden>
+          <div class="media project__media"><img src="https://picsum.photos/seed/JSP-t12/900/650" alt="" loading="lazy" /></div>
+          <div class="project__info"><h3>Armado de Tableros</h3></div>
+          <a class="project__more" href="servicio.html?s=armado-de-tableros">Ver más <span>↗</span></a>
+        </article>
+      </div>
+      <div class="projects__actions">
+        <button class="btn projects__toggle" type="button" data-show-all>
+          <span data-toggle-label>Ver todos los trabajos</span>
+          <span class="projects__toggleIcon" aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="showcase">
+      <div class="showcase__statement">
+        <h2 class="statement statement--light" data-statement>
+          Cada proyecto es un <em>trabajo en equipo</em>. Vos conoces la necesidad en tu empresa, nosotros conocemos la tecnología.
+        </h2>
+      </div>
+      <div class="stats">
+        <div class="stat" data-stat>
+          <span class="stat__num" data-count="100" data-prefix="+">+0</span>
+          <span class="stat__label">Empresas aliadas</span>
+        </div>
+        <div class="stat" data-stat>
+          <span class="stat__num" data-count="15" data-prefix="+">+0</span>
+          <span class="stat__label">Años de trayectoria</span>
+        </div>
+        <div class="stat" data-stat>
+          <span class="stat__badge" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="64" height="64" fill="none">
+              <circle cx="32" cy="32" r="29" fill="#ffffff" />
+              <path d="M19 33l9 9 17-19" stroke="#000000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="stat__label">Profesionales trabajando a detalle en lo que necesites</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="proceso">
+      <div class="process__head">
+        <h2 class="section-title" data-title-reveal>Clientes Satisfechos</h2>
+      </div>
+      <div class="process__text">
+        <p>Nuestra meta principal es mostrar, con resultados concretos, que el área de Tecnología puede pasar de ser un simple soporte técnico a convertirse en un socio estratégico del negocio, que ayude a reducir costos de forma significativa. Buscamos construir vínculos sólidos y duraderos, apoyados en resultados que respalden la inversión.</p>
+        <p>Te invitamos a ver los siguientes casos donde los clientes quedaron satisfechos con nuestros servicios</p>
+        <a class="btn process__btn" href="casos.html">Ver Casos <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="cta" id="contacto">
+      <div class="cta__marq" aria-hidden="true">
+        <div class="cta__marqTrack" data-marquee data-speed="0.8">
+          <span>Hablemos</span><span>·</span><span>Build with JSP</span><span>·</span>
+          <span>Hablemos</span><span>·</span><span>Build with JSP</span><span>·</span>
+        </div>
+      </div>
+      <div class="cta__body">
+        <p class="cta__eyebrow" data-hero-fade>Tenes una idea en mente?</p>
+        <h2 class="cta__big" data-title-reveal>No la postergues mas</h2>
+        <p class="cta__sub">Contanos tu idea y te ayudamos de la mejor manera a crecer tu empresa</p>
+        <div class="cta__actions">
+          <a class="btn btn--accent" href="mailto:hola@jsp.studio" data-magnetic>hola@jsp.studio</a>
+          <a class="btn" href="tel:+34600000000" data-magnetic>+34 600 000 000</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">JSP<span class="dot"></span></span>
+        <p class="footer__tag">Servicios tecnológicos para empresas e industrias.</p>
+      </div>
+      <div class="footer__nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Trabajos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer__social">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Behance</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> JSP</span>
+      <span class="footer__bottom-note">Todos los derechos reservados.</span>
+      <a class="footer__toplink" href="#hero">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
